@@ -17,7 +17,7 @@ Set the link in the ArcToolBox to the file SNIP.py (right click / properties / l
 
 For running SNIP the data input need to have the exact form.
 
-### ## Street Network (Single Part Line Shape)	
+### Street Network (Single Part Line Shape)	
 LENGTH (Length of the line segment)
 X_START (X coordinate of line segment start.)
 X_END (X coordinate of line segment end)
