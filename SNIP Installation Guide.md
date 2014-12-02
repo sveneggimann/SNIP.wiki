@@ -1,5 +1,4 @@
-SNIP Installation Guide 
-This manual helps you to install and run SNIP with ArcGIS. 
+This short manual helps you to install and run SNIP with ArcGIS. 
 
 # System Requirements
 You need to have installed Python 2.7 and a running arcpy library from ArcGIS.
