@@ -5,12 +5,12 @@ You need to have installed Python 2.7 and a running arcpy library from ArcGIS.
 Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case newer versions are used slight adaptations might be needed.
 
 # Step 1: Download Scripts
-- Download all python files and the ArcToolBox from: https://github.com/eggimasv/SNIP  
+- Download all python files and the ArcToolbox from: https://github.com/eggimasv/SNIP  
 - Store all files in a local folder and change the path in the SNIP.py file on line 34 to
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
-# Step 2: Install the ArcToolBox
-Set the link in the ArcToolBox to the file SNIP.py (right click / properties / location --> Link to file)
+# Step 2: Install the ArcToolbox
+Set the link in the ArcToolbox to the file SNIP.py (right click / properties / location --> Link to file)
  
 # Step 3: Prepare Data
 For running SNIP the data input need to have the exact form.
