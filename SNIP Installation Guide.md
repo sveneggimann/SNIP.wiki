@@ -33,7 +33,7 @@ The closest point on the street network of each node needs to be found. This can
 			
 **DEM (Point Shape)**
 * POINT_X (X coordinate of central cell point)
-* POINT_Y(Y coordinate of central cell point)
+* POINT_Y (Y coordinate of central cell point)
 * GRID_CODE (Height)	
 
 In case a raster is provided the raster needs to be converted to points.
