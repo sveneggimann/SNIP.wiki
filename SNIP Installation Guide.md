@@ -1,6 +1,6 @@
 This short manual helps you to install and run SNIP with ArcGIS. 
 
-# System Requirements
+**System Requirements**
 You need to have installed Python 2.7 and a running arcpy library from ArcGIS.
 Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case newer versions are used slight adaptations might be needed.
 
