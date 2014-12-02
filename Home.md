@@ -11,13 +11,13 @@ Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case newer ver
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
 # Step 2: Install the ArcToolBox
-Set the link in the ArcToolBox to the file SNIP.py (see Fig. 1)
+Set the link in the ArcToolBox to the file SNIP.py (right click / properties / location --> Link to file)
  
 # Step 3: Prepare Data
 
 For running SNIP the data input need to have the exact form.
 
-## Street Network (Single Part Line Shape)	
+### ## Street Network (Single Part Line Shape)	
 LENGTH (Length of the line segment)
 X_START (X coordinate of line segment start.)
 X_END (X coordinate of line segment end)
