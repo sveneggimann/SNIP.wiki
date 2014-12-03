@@ -6,7 +6,7 @@ Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case newer ver
 
 # Step 1: Download Scripts
 - Download all python files and the ArcToolbox from: https://github.com/eggimasv/SNIP  
-- Store all files in a local folder and change the path in the SNIP.py file on line 34 to
+- Store all files in a local folder and change the path in the SNIP.py file on line 38 to
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
 # Step 2: Install the ArcToolbox
