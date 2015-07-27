@@ -13,7 +13,7 @@ Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case later ver
 # Step 2: Install the ArcToolbox
 Set the link in the ArcToolbox to the file SNIP.py (right click on toolbox / properties / location --> Link to the main python file SNIP_arcgis.py)
  
-# Step 3: Prepare Data
+# Step 3: Prepare GIS Data
 For running SNIP the GIS data input need to contain the following properties (check with provided test dataset to compare all attributes):
 
 **Street Network (Single Part Line Shape)**
