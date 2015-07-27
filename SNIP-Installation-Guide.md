@@ -2,18 +2,19 @@ This short manual helps you to install and run SNIP with ArcGIS.
 
 **System Requirements**
 You need to have installed Python 2.7 and a running arcpy library from ArcGIS.
-Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case later versions are used slight adaptations might be needed.
 
-# Step 1: Download Scripts
+Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case later versions are used adaptations might be necessary.
+
+# Step 1: Download all Files
 - Download all python files and the ArcToolbox from: https://github.com/eggimasv/SNIP  
-- Store all files in a local folder and change the path in the SNIP.py file on line 38 to
+- Store all files in a local folder and change the path in the SNIP.py file on line 41.
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
 # Step 2: Install the ArcToolbox
-Set the link in the ArcToolbox to the file SNIP.py (right click / properties / location --> Link to file)
+Set the link in the ArcToolbox to the file SNIP.py (right click on toolbox / properties / location --> Link to the main python file SNIP_arcgis.py)
  
 # Step 3: Prepare Data
-For running SNIP the data input need to have the exact form.
+For running SNIP the GIS data input need to contain the following properties (check with provided test dataset to compare all attributes):
 
 **Street Network (Single Part Line Shape)**
 * LENGTH (Length of the line segment)
