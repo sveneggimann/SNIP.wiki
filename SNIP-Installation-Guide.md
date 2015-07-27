@@ -11,7 +11,7 @@ Remark: SNIP was tested on Python Version 2.7 and ArcGIS 10.2. In case later ver
 (e.g pythonScriptPath = "Q://yourLocalPath/../../FolderWithPythonScripts/")
 
 # Step 2: Install the ArcToolbox
-Set the link in the ArcToolbox to the file SNIP.py (right click on toolbox / properties / location --> Link to the main python file SNIP_arcgis.py)
+Open the ArcToolbox in your ArcCatalog. Set the link in the ArcToolbox to the file SNIP.py (right click on toolbox / properties / location. Set the link to the main python file named SNIP_arcgis.py)
  
 # Step 3: Prepare GIS Data
 For running SNIP the GIS data input need to contain the following properties (check with provided test dataset to compare all attributes):
